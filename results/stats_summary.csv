@@ -1,0 +1,2 @@
+control_mean,treatment_mean,lift_pct,p_value,ci_low,ci_high,significant
+4.4086,4.8074,9.05,0.0,7.59,10.5,True
