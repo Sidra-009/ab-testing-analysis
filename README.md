@@ -29,19 +29,6 @@ ab_testing_project/
     └── final_report.txt     # Text report
 ```
 
-## Setup & Run
-
-```bash
-# 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/ab-testing-analysis.git
-cd ab-testing-analysis
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Run the analysis
-python ab_test_analysis.py
-```
 
 ## Charts Generated
 
