@@ -219,7 +219,7 @@ Projected monthly retention gain: ~4,000 active users.
 """
     with open('results/final_report.txt', 'w') as f:
         f.write(report)
-    print("✅ Report saved to results/final_report.txt")
+    print("Report saved to results/final_report.txt")
     print(report)
 
 
